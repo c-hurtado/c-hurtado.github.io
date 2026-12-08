@@ -12,6 +12,6 @@
     "@babel/cli": "^7.25.9",
     "@babel/core": "^7.26.0",
     "@babel/preset-react": "^7.25.9",
-    "terser": "^5.51.2"
+    "terser": "^5.51.3"
   }
 }
