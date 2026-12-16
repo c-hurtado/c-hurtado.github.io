@@ -515,3 +515,431 @@ window.IMAGE_THUMBS_CARD = {
     287
   ]
 };
+// Screen-sized variants for the Art lightbox.
+window.IMAGE_THUMBS_LARGE = {
+  "/assets/img/gallery/Oil/IMG_1302.jpg": [
+    "/assets/img/thumbs/gallery/Oil/IMG_1302-large.webp",
+    2022,
+    2560
+  ],
+  "/assets/img/gallery/Oil/IMG_1308.jpg": [
+    "/assets/img/thumbs/gallery/Oil/IMG_1308-large.webp",
+    2161,
+    2178
+  ],
+  "/assets/img/gallery/Oil/IMG_1306.jpg": [
+    "/assets/img/thumbs/gallery/Oil/IMG_1306-large.webp",
+    1779,
+    2454
+  ],
+  "/assets/img/gallery/Oil/IMG_1304.jpg": [
+    "/assets/img/thumbs/gallery/Oil/IMG_1304-large.webp",
+    2284,
+    1758
+  ],
+  "/assets/img/gallery/Oil/IMG_1312.jpg": [
+    "/assets/img/thumbs/gallery/Oil/IMG_1312-large.webp",
+    2560,
+    1933
+  ],
+  "/assets/img/gallery/Oil/IMG_1313.jpg": [
+    "/assets/img/thumbs/gallery/Oil/IMG_1313-large.webp",
+    2560,
+    1958
+  ],
+  "/assets/img/gallery/DigitalPortraits/80spop.jpg": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/80spop-large.webp",
+    2560,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/2019-07-10 001 466.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/2019-07-10 001 466-large.webp",
+    960,
+    829
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_1174.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_1174-large.webp",
+    1800,
+    1200
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_1916.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_1916-large.webp",
+    1707,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_1920.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_1920-large.webp",
+    1707,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/2019-07-10 001 459.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/2019-07-10 001 459-large.webp",
+    1447,
+    2047
+  ],
+  "/assets/img/gallery/DigitalPortraits/2019-07-10 001 510.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/2019-07-10 001 510-large.webp",
+    640,
+    803
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_1921.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_1921-large.webp",
+    1707,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_1922.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_1922-large.webp",
+    2560,
+    1707
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_1925.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_1925-large.webp",
+    1707,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/2019-07-10 001 458.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/2019-07-10 001 458-large.webp",
+    1448,
+    2048
+  ],
+  "/assets/img/gallery/DigitalPortraits/B092C8ED-2133-4CCB-BBB7-B62650A4E166.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/B092C8ED-2133-4CCB-BBB7-B62650A4E166-large.webp",
+    1440,
+    1440
+  ],
+  "/assets/img/gallery/DigitalPortraits/C74264F1-FD41-4F51-8C37-7EA1DBFF3055.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/C74264F1-FD41-4F51-8C37-7EA1DBFF3055-large.webp",
+    1440,
+    1383
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_0282.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_0282-large.webp",
+    1981,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_0304.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_0304-large.webp",
+    1755,
+    2248
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_0458.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_0458-large.webp",
+    2141,
+    1437
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_0608.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_0608-large.webp",
+    2104,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_0676.jpeg": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_0676-large.webp",
+    1800,
+    1200
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_0791.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_0791-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_0797.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_0797-large.webp",
+    1686,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_0811.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_0811-large.webp",
+    2560,
+    1810
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_0831.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_0831-large.webp",
+    1800,
+    1200
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_0839.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_0839-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_0857.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_0857-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_0859.jpeg": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_0859-large.webp",
+    1800,
+    1200
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_0959.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_0959-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_1015.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_1015-large.webp",
+    2560,
+    2511
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_1103.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_1103-large.webp",
+    1800,
+    1200
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_1140.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_1140-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_1923.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_1923-large.webp",
+    1707,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_1924.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_1924-large.webp",
+    1707,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/IMG_1934.JPG": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/IMG_1934-large.webp",
+    2560,
+    1707
+  ],
+  "/assets/img/gallery/DigitalPortraits/Photo Jun 23, 14 30 02.png": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/Photo Jun 23, 14 30 02-large.webp",
+    2560,
+    1114
+  ],
+  "/assets/img/gallery/DigitalPortraits/Photo Sep 07, 07 23 14 (1).jpg": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/Photo Sep 07, 07 23 14 (1)-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/DigitalPortraits/Photo Sep 12, 23 40 00.png": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/Photo Sep 12, 23 40 00-large.webp",
+    1998,
+    2483
+  ],
+  "/assets/img/gallery/DigitalPortraits/bw.jpg": [
+    "/assets/img/thumbs/gallery/DigitalPortraits/bw-large.webp",
+    2100,
+    1500
+  ],
+  "/assets/img/gallery/Studies/2019-07-10 001 8140.PNG": [
+    "/assets/img/thumbs/gallery/Studies/2019-07-10 001 8140-large.webp",
+    1541,
+    2560
+  ],
+  "/assets/img/gallery/Studies/2019-07-10 001 8141.JPG": [
+    "/assets/img/thumbs/gallery/Studies/2019-07-10 001 8141-large.webp",
+    1440,
+    1800
+  ],
+  "/assets/img/gallery/Studies/2019-07-10 001 8142.PNG": [
+    "/assets/img/thumbs/gallery/Studies/2019-07-10 001 8142-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/Studies/2019-07-10 001 8143.JPG": [
+    "/assets/img/thumbs/gallery/Studies/2019-07-10 001 8143-large.webp",
+    1606,
+    2560
+  ],
+  "/assets/img/gallery/Studies/IMG_0072.PNG": [
+    "/assets/img/thumbs/gallery/Studies/IMG_0072-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/Studies/IMG_0614.JPG": [
+    "/assets/img/thumbs/gallery/Studies/IMG_0614-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/Studies/IMG_0618.jpeg": [
+    "/assets/img/thumbs/gallery/Studies/IMG_0618-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/Studies/Photo Jun 15, 10 41 19.jpg": [
+    "/assets/img/thumbs/gallery/Studies/Photo Jun 15, 10 41 19-large.webp",
+    2264,
+    1614
+  ],
+  "/assets/img/gallery/Studies/Photo May 18, 15 59 47.jpg": [
+    "/assets/img/thumbs/gallery/Studies/Photo May 18, 15 59 47-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/Studies/Photo May 21, 20 31 39.jpg": [
+    "/assets/img/thumbs/gallery/Studies/Photo May 21, 20 31 39-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/CommissionsAndFriends/2019-07-10 001 465.JPG": [
+    "/assets/img/thumbs/gallery/CommissionsAndFriends/2019-07-10 001 465-large.webp",
+    1500,
+    1224
+  ],
+  "/assets/img/gallery/CommissionsAndFriends/2019-07-10 001 614.JPG": [
+    "/assets/img/thumbs/gallery/CommissionsAndFriends/2019-07-10 001 614-large.webp",
+    1800,
+    1328
+  ],
+  "/assets/img/gallery/CommissionsAndFriends/2019-07-10 001 625.JPG": [
+    "/assets/img/thumbs/gallery/CommissionsAndFriends/2019-07-10 001 625-large.webp",
+    2000,
+    2000
+  ],
+  "/assets/img/gallery/CommissionsAndFriends/Photo Sep 12, 23 41 03.png": [
+    "/assets/img/thumbs/gallery/CommissionsAndFriends/Photo Sep 12, 23 41 03-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/CommissionsAndFriends/ej.png": [
+    "/assets/img/thumbs/gallery/CommissionsAndFriends/ej-large.webp",
+    1280,
+    1745
+  ],
+  "/assets/img/gallery/CommissionsAndFriends/keigov3.jpg": [
+    "/assets/img/thumbs/gallery/CommissionsAndFriends/keigov3-large.webp",
+    2560,
+    1776
+  ],
+  "/assets/img/gallery/CommissionsAndFriends/maddy.jpg": [
+    "/assets/img/thumbs/gallery/CommissionsAndFriends/maddy-large.webp",
+    960,
+    621
+  ],
+  "/assets/img/gallery/CommissionsAndFriends/matt.jpg": [
+    "/assets/img/thumbs/gallery/CommissionsAndFriends/matt-large.webp",
+    895,
+    1059
+  ],
+  "/assets/img/gallery/CommissionsAndFriends/rene.jpg": [
+    "/assets/img/thumbs/gallery/CommissionsAndFriends/rene-large.webp",
+    934,
+    1408
+  ],
+  "/assets/img/gallery/CommissionsAndFriends/tumblr_nx7gf6jDdw1tsh4b6o1_1280.jpg": [
+    "/assets/img/thumbs/gallery/CommissionsAndFriends/tumblr_nx7gf6jDdw1tsh4b6o1_1280-large.webp",
+    1280,
+    853
+  ],
+  "/assets/img/gallery/CommissionsAndFriends/yusun.jpg": [
+    "/assets/img/thumbs/gallery/CommissionsAndFriends/yusun-large.webp",
+    749,
+    954
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/12307538_10153268100233907_6064951705480197043_o.jpg": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/12307538_10153268100233907_6064951705480197043_o-large.webp",
+    1822,
+    2048
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_0379.JPG": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_0379-large.webp",
+    2000,
+    2560
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_0407.JPG": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_0407-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_0449.JPG": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_0449-large.webp",
+    2560,
+    1920
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_0454.JPG": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_0454-large.webp",
+    1137,
+    1676
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_0456.JPG": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_0456-large.webp",
+    2071,
+    2560
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_0539.PNG": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_0539-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_0544.JPG": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_0544-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_0662.jpeg": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_0662-large.webp",
+    1399,
+    1200
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_0734.JPG": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_0734-large.webp",
+    2261,
+    2560
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_1037.JPG": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_1037-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_1047.JPG": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_1047-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_1054.JPG": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_1054-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_1066.JPG": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_1066-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_1079.JPG": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_1079-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/IMG_1086.JPG": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/IMG_1086-large.webp",
+    1810,
+    2560
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/Photo Apr 10, 9 24 56 AM.jpg": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/Photo Apr 10, 9 24 56 AM-large.webp",
+    1080,
+    1080
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/aziz.jpg": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/aziz-large.webp",
+    1224,
+    1400
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/solar.jpg": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/solar-large.webp",
+    1500,
+    1980
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/soyul.jpeg": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/soyul-large.webp",
+    1280,
+    1394
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/starlord.jpg": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/starlord-large.webp",
+    1280,
+    831
+  ],
+  "/assets/img/gallery/FanArtAndCharacters/tumblr_nx7gj6FfGB1tsh4b6o1_1280.jpg": [
+    "/assets/img/thumbs/gallery/FanArtAndCharacters/tumblr_nx7gj6FfGB1tsh4b6o1_1280-large.webp",
+    1280,
+    864
+  ]
+};

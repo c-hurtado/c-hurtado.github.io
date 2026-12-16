@@ -203,7 +203,7 @@ function ArtSection({ accentColor }) {
           {lightboxLoaded !== activeImages[lightbox.i] && (
             <div className="art-lightbox-spinner" style={{ '--accent-spin': accent }} onClick={e => e.stopPropagation()} />
           )}
-          <img src={activeImages[lightbox.i]} alt={artCaptionText(activeImages[lightbox.i]) || `${activeCategory.label} by Carlos Hurtado, piece ${lightbox.i + 1} of ${activeImages.length}`} onClick={e => e.stopPropagation()} onLoad={() => setLightboxLoaded(activeImages[lightbox.i])} style={{
+          <img key={activeImages[lightbox.i]} src={largeOf(activeImages[lightbox.i])} onError={fallbackToOriginal(activeImages[lightbox.i])} alt={artCaptionText(activeImages[lightbox.i]) || `${activeCategory.label} by Carlos Hurtado, piece ${lightbox.i + 1} of ${activeImages.length}`} onClick={e => e.stopPropagation()} onLoad={() => setLightboxLoaded(activeImages[lightbox.i])} style={{
             maxWidth: '88vw', maxHeight: '88vh', objectFit: 'contain', borderRadius: 6,
             boxShadow: `0 0 40px color-mix(in oklch, ${accent} 40%, transparent)`,
             display: lightboxLoaded === activeImages[lightbox.i] ? 'block' : 'none',

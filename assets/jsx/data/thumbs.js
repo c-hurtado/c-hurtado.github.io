@@ -4,6 +4,13 @@
 // (added to the data but the script not re-run) falls back to the original.
 const IMAGE_THUMBS = window.IMAGE_THUMBS || {};
 const IMAGE_THUMBS_CARD = window.IMAGE_THUMBS_CARD || {};
+const IMAGE_THUMBS_LARGE = window.IMAGE_THUMBS_LARGE || {};
+
+// Screen-sized copy for the Art lightbox; the original if none was generated.
+function largeOf(src) {
+  const t = IMAGE_THUMBS_LARGE[src];
+  return t ? t[0] : src;
+}
 
 function thumbOf(src, card) {
   const t = (card && IMAGE_THUMBS_CARD[src]) || IMAGE_THUMBS[src];
