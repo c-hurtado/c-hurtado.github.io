@@ -18,7 +18,7 @@ function AwardBadge({ org, category, logo, accent, muted, invert }) {
     }}>
       <div style={{ height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
         {logo ? (
-          <img src={logo} alt={`${org} logo`} width={LOGO_SIZES[logo.split('/').pop()]?.[0]} height={LOGO_SIZES[logo.split('/').pop()]?.[1]} style={{
+          <img src={logo} alt={`${org} logo`} width={LOGO_SIZES[logo.split('/').pop()]?.[0]} height={LOGO_SIZES[logo.split('/').pop()]?.[1]} loading="lazy" decoding="async" style={{
             height: '100%', maxWidth: 120, width: 'auto', objectFit: 'contain', display: 'block',
             filter: invert ? 'grayscale(1) invert(1) brightness(1.6)' : 'none',
           }} />
