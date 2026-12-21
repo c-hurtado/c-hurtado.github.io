@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ page.title }} — Carlos Hurtado</title>
+{% seo title=false %}
+<link rel="preload" as="font" type="font/woff2" href="{{ site.url }}/assets/fonts/google/space-grotesk.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="{{ site.url }}/assets/fonts/google/dm-sans.woff2" crossorigin>
+{% capture home_scss %}{% include home-styles.scss %}{% endcapture %}
+<style>{{ home_scss | scssify }}</style>
+<style>
+  .sub-wrap { position: relative; z-index: 2; max-width: 820px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 40px) 64px; }
+  .sub-back { display: inline-block; margin-bottom: 28px; font: 500 14px 'DM Sans', sans-serif; color: var(--cyan); text-decoration: none; }
+  .sub-back:hover, .sub-back:focus-visible { text-decoration: underline; }
+  .sub-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 10px; padding: clamp(24px, 4vw, 44px); backdrop-filter: blur(10px); }
+  .sub-card h1 { font: 700 clamp(30px, 5vw, 44px)/1.1 'Space Grotesk', sans-serif; letter-spacing: -0.02em; margin-bottom: 8px; }
+  .sub-card .sub-lede { color: var(--text-dim); font-size: 15px; margin-bottom: 28px; }
+  .sub-card h2 { font: 600 12px 'Space Grotesk', sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: var(--pink); margin: 32px 0 12px; }
+  .sub-card p, .sub-card li { font-size: 16px; line-height: 1.8; color: var(--text-dim); }
+  .sub-card ul { padding-left: 1.2em; }
+  .sub-card a { color: var(--cyan); }
+  .sub-card strong { color: var(--text); font-weight: 600; }
+  .sub-card .tool-group { margin-bottom: 18px; }
+  .sub-card .tool-cat { font: 500 12px 'DM Sans', sans-serif; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-dim); margin-bottom: 8px; }
+  .sub-card .tool-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .sub-card .tool-chips a { padding: 5px 10px; border-radius: 4px; border: 1px solid var(--purple-a3); background: oklch(12% 0.05 290 / 0.5); font: 12px 'Space Grotesk', sans-serif; color: var(--text); text-decoration: none; }
+  .sub-card .tool-chips a:hover, .sub-card .tool-chips a:focus-visible { border-color: var(--cyan); color: var(--cyan); }
+  .sub-foot { margin-top: 28px; font-size: 13px; color: var(--text-dim); }
+</style>
+<link rel="icon" type="image/png" href="{{ site.url }}/favicon.png">
+<link rel="icon" href="{{ site.url }}/favicon.ico">
+<link rel="apple-touch-icon" href="{{ site.url }}/assets/img/favicons/apple-icon-precomposed.png">
+</head>
+<body>
+  <div class="site-bg"></div>
+  {% include grid.html %}
+  <div class="horizon-line"></div>
+  <div class="sub-wrap">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="sub-back" href="/">&larr; carloshurtado.com</a>
+    <main id="main" class="sub-card" tabindex="-1">
+      <h1>{{ page.title }}</h1>
+      {% if page.lede %}<p class="sub-lede">{{ page.lede }}</p>{% endif %}
+      {{ content }}
+      {% if page.updated %}<p class="sub-foot">Last updated {{ page.updated }}. <a href="/now/">Now</a> &middot; <a href="/uses/">Uses</a></p>{% endif %}
+    </main>
+  </div>
+</body>
+</html>
